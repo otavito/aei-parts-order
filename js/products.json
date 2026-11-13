@@ -27,7 +27,7 @@
     {
         "Title": "A3016 (A/B SPLIT BOARD)",
         "ProductCategory": "Boards",
-        "img": ""
+        "img": "https://aei.blob.core.windows.net/pictures/products/boards/A3016_AB_SPLIT_BOARD.png"
     },
     {
         "Title": "A3017 (8 AO/RELAY MODULE)",
@@ -62,12 +62,7 @@
     {
         "Title": "INLET IND/B (INLET INDICATOR BOARD - 24VDC)",
         "ProductCategory": "Boards",
-        "img": ""
-    },
-    {
-        "Title": "MCU-IND (MCU INDICATOR BOARD - 24VAC)",
-        "ProductCategory": "Boards",
-        "img": ""
+        "img": "https://aei.blob.core.windows.net/pictures/products/boards/INLET_INDB.png"
     },
     {
         "Title": "PCB-000076F (TEMP SENSOR BOARD)",
@@ -112,7 +107,7 @@
     {
         "Title": "CONV-HUB-485-4 (ISOLATED RS485 HUB / SPLITTER / REPEATER)",
         "ProductCategory": "Computer and parts",
-        "img": ""
+        "img": "https://aei.blob.core.windows.net/pictures/products/CONV-HUB-485-4.png"
     },
     {
         "Title": "DVI MONITOR CABLE 6'",
@@ -177,7 +172,7 @@
     {
         "Title": "LIGHT DIMMER PANEL 5",
         "ProductCategory": "Controllers and modules",
-        "img": ""
+        "img": "https://aei.blob.core.windows.net/pictures/products/LIGHT_DIMMER_PANEL_5.png"
     },
     {
         "Title": "MCUN (MODBUS)",
@@ -287,7 +282,7 @@
     {
         "Title": "ASY-000237 (POWER SUPPLY 110V/230V TO 12.6VDC)",
         "ProductCategory": "Scales",
-        "img": ""
+        "img": "https://www.hogslat.com/images/thumbs/0010172_bintrac-power-transformer-115230vac-to-126vdc_600.jpeg"
     },
     {
         "Title": "CAB-000009 (CABLE 22AWG 4 CONDUCTOR SHIELDED)",
@@ -312,7 +307,7 @@
     {
         "Title": "MCA-000001 (BINTRAC INDICATOR)",
         "ProductCategory": "Scales",
-        "img": ""
+        "img": "https://www.hogslat.com/images/thumbs/0007355_bintrac-fill-level-indicator.jpeg"
     },
     {
         "Title": "MCA-00301 (BINTRAC INDICATOR 6 DIGIT)",
@@ -322,12 +317,12 @@
     {
         "Title": "MIA-000007 (HOUSELINK SCALE INTERFACE)",
         "ProductCategory": "Scales",
-        "img": ""
+        "img": "https://cdn11.bigcommerce.com/s-ncrfq5jlmz/images/stencil/1280x1280/products/7456/5069/House-Link-Serial_Interface_800x602__45304.1786120288.png?c=1"
     },
     {
         "Title": "MIA-000008 (MIA-000008 HL-10E HOUSELINK ETHERNET INTERFACE)",
         "ProductCategory": "Scales",
-        "img": ""
+        "img": "https://cdn11.bigcommerce.com/s-ncrfq5jlmz/images/stencil/1280x1280/products/7458/5065/House-Link-Ethernet-Interface-2_NoShadow__56415.1786120075.png?c=1"
     },
     {
         "Title": "MLB-200000 (SINGLE 10K LOAD CELL W/ W LEG ADAPTER)",
@@ -392,12 +387,12 @@
     {
         "Title": "SENSOR CONNECTOR BOX (SCB-0-10V)",
         "ProductCategory": "Sensors",
-        "img": ""
+        "img": "https://aei.blob.core.windows.net/pictures/products/TSCB.png"
     },
     {
         "Title": "SENSOR CONNECTOR BOX (SCB-1 TEMP SENSOR)",
         "ProductCategory": "Sensors",
-        "img": ""
+        "img": "https://aei.blob.core.windows.net/pictures/products/TSCB.png"
     },
     {
         "Title": "STATIC PRESSURE SENSOR",
@@ -495,17 +490,7 @@
         "img": "https://aei.blob.core.windows.net/pictures/products/CABLE-010.png"
     },
     {
-        "Title": "Assembly kit for EggXact egg counter w/ short and long mounting bracket",
-        "ProductCategory": "Egg counters",
-        "img": "https://aei.blob.core.windows.net/pictures/products/ASSEMBLY_KIT_EC.png"
-    },
-    {
         "Title": "Assembly kit for EggXact egg counter w/ two long mounting brackets",
-        "ProductCategory": "Egg counters",
-        "img": "https://aei.blob.core.windows.net/pictures/products/ASSEMBLY_KIT_EC.png"
-    },
-    {
-        "Title": "Assembly kit for EggXact egg counter w/ two short mounting brackets",
         "ProductCategory": "Egg counters",
         "img": "https://aei.blob.core.windows.net/pictures/products/ASSEMBLY_KIT_EC.png"
     },

@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
     const form = document.querySelector("form");
     const submitMessage = document.getElementById("submitMessage");
@@ -19,6 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 telefone: document.getElementById("phone").value,
                 po: document.getElementById("po").value,
                 requestType: requestType,
+                instructions: document.getElementById("instructions").value.trim(),
                 endereco: {
                     rua: document.getElementById("street").value,
                     apt: document.getElementById("apartment").value,
@@ -61,7 +63,8 @@ document.addEventListener("DOMContentLoaded", () => {
                             : "I want to quote these items"
                     },
                     items,
-                    shipmentAddress
+                    shipmentAddress,
+                    specialInstructions: pedido.dadosCliente.instructions
                 })
             });
 
