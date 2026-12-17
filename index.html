@@ -11,6 +11,38 @@
 </head>
 
 <body>
+    <div id="address-banner" style="position: relative; z-index: 1001; width: 100%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 0; padding: 10px 48px; background: #eef6ff; border-bottom: 1px solid #b9d7f5; color: #1f2d3d; font-size: 14px;">
+        <button id="close-address-banner" type="button" aria-label="Close" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); border: 0; background: transparent; color: #4a5a6a; font-size: 22px; line-height: 1; cursor: pointer;">&times;</button>
+        <div style="text-align: center;">
+            <strong>Dear customer,</strong> starting January 4, our app will have a new address:
+            <a href="https://parts.speria.shop/" style="color: #1769aa; font-weight: 600;">https://parts.speria.shop/</a>
+            We are making this change to improve your experience.
+        </div>
+        <button id="copy-new-address" type="button" style="flex: 0 0 auto; border: 0; border-radius: 6px; padding: 8px 12px; background: #1769aa; color: white; font-weight: 600; cursor: pointer;">Save the new link</button>
+    </div>
+
+    <script>
+        document.getElementById("close-address-banner").addEventListener("click", function () {
+            document.getElementById("address-banner").remove();
+        });
+
+        document.getElementById("copy-new-address").addEventListener("click", async function () {
+            const link = "https://parts.speria.shop/";
+            try {
+                await navigator.clipboard.writeText(link);
+                this.textContent = "Link saved";
+            } catch (error) {
+                const temporaryInput = document.createElement("input");
+                temporaryInput.value = link;
+                document.body.appendChild(temporaryInput);
+                temporaryInput.select();
+                document.execCommand("copy");
+                temporaryInput.remove();
+                this.textContent = "Link saved";
+            }
+        });
+    </script>
+
     <header>
         <nav class="cabecalho">
             <div id="logo">
@@ -256,6 +288,11 @@
 
 
     document.addEventListener("DOMContentLoaded", () => {
+        const banner = document.getElementById("address-banner");
+        const header = document.querySelector("header");
+        if (banner && header) {
+            banner.style.marginTop = `${header.offsetHeight}px`;
+        }
         carregarProdutos().then(() => verificarCarrinhoAtivo());
     });
 
